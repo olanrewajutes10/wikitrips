@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav{
+    background-color: black;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+}
+.text{
+    color: white;
+}
+span{
+    color: chartreuse;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 100px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.serv{
+    display: flex;
+}
+.navlogo{
+    width: 35%;
+}
+ul{
+    display: flex;
+    gap: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+li{
+    list-style-type: none;
+}
+.every{
+    color: #006283;
+}
+.t2{
+    color: black;
+}
+h1{
+    font-family: "Poppins", sans-serif;
+    width: 500px;
+    font-weight: 900;
+    font-size: 40px;
+}
+.hero-content{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    align-items: center;
+}
+.himg{
+    width: 100%;
+}
+.top{
+    font-family: "Poppins", sans-serif;
+    margin: 30px;
+    color: greenyellow;
+    display: flex;
+    justify-content: center;
+}
+.firstimg{
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 125px;
+}
+.image1{
+  	position: relative;
+}
+.ukimg{
+    width: 500px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+.image2{
+  	position: relative;
+}
+.dubaiimg{
+    width: 500px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+.restimgs{
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 125px;
+}
+.image3{
+  	position: relative;
+}
+.canadaimg{
+    width: 240px;
+    margin-top: 10px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+.image4{
+  	position: relative;
+}
+.parisimg{
+    width: 240px;
+    margin-top: 10px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+
+.image5{
+  	position: relative;
+}
+.turkeyimg{
+    width: 240px;
+    margin-top: 10px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+.imag6{
+  	position: relative;
+}
+.usaimg{
+    width: 240px;
+    margin-top: 10px;
+    height: 230px;
+    border-radius: 20px;
+    filter: brightness(70%);
+}
+.imgs{
+    position: absolute;
+    top: 8px;
+    left: 16px;
+    color: white;
+    padding: 10px;
+    font-family: "Poppins", sans-serif;
+}
+.tme{
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    color: #006283;
+    font-family: "Poppins", sans-serif;
+}
+
+
